@@ -123,4 +123,4 @@ Les ombrières existantes ne viennent pas d'un jeu de données : leurs positions
 ## Licence
 
 - **Texte et données produites** : [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), car elles contiennent des données OpenStreetMap et Ville de Paris sous ODbL. Mentionner : « © Baptiste Eisele, données Île-de-France Mobilités, Ville de Paris, Eau de Paris, L'Institut Paris Region, INSEE, Base Adresse Nationale, © contributeurs OpenStreetMap ».
-- **Code** (`scripts/`) : licence MIT, voir [LICENSE](LICENSE).
+
